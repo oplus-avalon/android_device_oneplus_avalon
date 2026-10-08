@@ -1,1 +1,4 @@
 import /odm/etc/${ro.boot.prjname}/build.${ro.boot.hardware.revision}.prop
+
+# Key attestation
+ro.product.device_for_attestation=OP5E93L1
