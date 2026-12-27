@@ -906,7 +906,6 @@ odm/etc/camera/stereoParams.bin
 odm/etc/camera/text_enhance_yuv_v1.tflite
 odm/etc/camera/wide_inv_padding_mapxy_33x25.bin
 odm/etc/camera/wide_padding_mapxy_33x25.bin
-odm/etc/init/init.camera_process.rc
 odm/etc/init/vendor.oplus.hardware.cammidasservice-V1-service.rc
 odm/etc/vintf/manifest/manifest_oplus_camera_rfi.xml
 odm/etc/vintf/manifest/manifest_oplus_cammidasservice_aidl.xml
